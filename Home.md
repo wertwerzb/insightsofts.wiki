@@ -1,1 +1,1 @@
-Welcome to the insightsofts wiki!
+欢迎使用易思通威客!
